@@ -29,3 +29,5 @@ featuring:<br>
 Malcolm Hearn (b. 1973) is a Brooklyn-based Emmy award winning documentary filmmaker. He has directed and produced numerous independent documentaries, including: LIBERIA: THE SECRET WAR, an on-the-ground look at the Liberian Civil War; and TRAGEDY, a story of Queensbridge, the largest housing project in the world, through the experiences of Hip Hop icons Tragedy Khadafi, Capone, Havoc, and more. His first film examining artistic practices was MAKE, an intimate journey into the lives of four American self-taught artists. The film premiered at the American Folk Art Museum, with David Byrne describing it as, “high and fun and beautifully primal, crazy enlightening as it gets.”
 
 In addition to streaming platforms, network television and international film festivals, Hearn's work has been showcased on the Criterion Channel, at institutions such as the Museum of Modern Art (MoMA), White Columns, the Brooklyn Academy of Music Next Wave Festival, and the Maysles Documentary Center in Harlem.
+
+<img src="https://res.cloudinary.com/sunview/image/upload/v1796606871/posts/2026-12-10-cultural-capital-still_m1kiju.png" alt="still from Cultural Capital" />
