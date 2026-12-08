@@ -18,7 +18,7 @@ featuring:<br>
 **ROSALYN DEUTSCHE**<br>
 **HAL FOSTER**<br>
 **MING LIN**<br>
-**LEAH PIRES \*\*\***<br>
+**LEAH PIRES**<br>
 **MARTHA ROSLER**<br>
 **PETER ROSTOVSKY**<br>
 **GEORGIA SAGRI**<br>
